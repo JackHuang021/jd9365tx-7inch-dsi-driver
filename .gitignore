@@ -1,0 +1,16 @@
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.order
+*.symvers
+*.dtbo
+.tmp_versions/
+modules.order
+Module.symvers
+jadard_touch/.*.cmd
+jadard_touch/*.o
+__pycache__/
+*.pyc
